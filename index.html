@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABDULAZIZ</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome Ikonkalari -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- O'z CSS faylimiz -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar (Menyu) -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="fas fa-graduation-cap me-2"></i>ABDULAZIZ
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#">Bosh sahifa</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#kurslar">Kurslar</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#mentorlar">Mentorlar</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#fikrlar">Fikrlar</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#blog">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link btn btn-cta text-white ms-lg-2" href="#">Bepul dars</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Asosiy Banner -->
+    <header class="hero-section text-center text-white py-5">
+        <div class="hero-blob blob-1"></div>
+        <div class="hero-blob blob-2"></div>
+        <div class="hero-blob blob-3"></div>
+        <div class="container position-relative">
+            <h1 class="display-4 fw-bold">ABDULAZIZ – bilim olish va ulashishning yangi davri!</h1>
+            <p class="lead">Matematika, Geometriya .</p>
+            <a href="#" class="btn btn-warning btn-lg mt-3">
+                <i class="fas fa-play-circle me-2"></i>Bepul dars oling
+            </a>
+        </div>
+    </header>
+
+    <!-- Afzalliklar Bo'limi -->
+    <section class="py-5 advantages-section">
+        <div class="container">
+            <h2 class="text-center mb-5 section-title">Bizning Afzalliklarimiz</h2>
+            <div class="row">
+                <div class="col-md-3 text-center mb-4">
+                    <div class="card h-100 border-0 shadow adv-card adv-1">
+                        <div class="card-body">
+                            <i class="fas fa-chalkboard-teacher fa-3x mb-3"></i>
+                            <h5>Malakali mentorlar</h5>
+                            <p>Tajribali mentorlardan bilim oling.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 text-center mb-4">
+                    <div class="card h-100 border-0 shadow adv-card adv-2">
+                        <div class="card-body">
+                            <i class="fas fa-users fa-3x mb-3"></i>
+                            <h5>Bizning talabalar</h5>
+                            <p>Talabalarimiz ko'nikmalarini yaxshilagan.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 text-center mb-4">
+                    <div class="card h-100 border-0 shadow adv-card adv-3">
+                        <div class="card-body">
+                            <i class="fas fa-laptop fa-3x mb-3"></i>
+                            <h5>Onlayn darslar</h5>
+                            <p>Onlayn kurslar yordamida bilimlaringizni oshiring.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 text-center mb-4">
+                    <div class="card h-100 border-0 shadow adv-card adv-4">
+                        <div class="card-body">
+                            <i class="fas fa-video fa-3x mb-3"></i>
+                            <h5>Video kurslar</h5>
+                            <p>Istagan vaqtda va joyda ta'lim oling.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mentorlar Bo'limi -->
+    <section id="mentorlar" class="py-5 mentors-section">
+        <div class="container">
+            <h2 class="text-center mb-5 section-title">Mentorlar</h2>
+            <div class="row" id="mentorlar-list">
+                <!-- Mentorlar bu yerga JavaScript orqali yuklanadi -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Fikrlar Bo'limi -->
+    <section id="fikrlar" class="py-5 reviews-section">
+        <div class="container">
+            <h2 class="text-center mb-5 section-title">Talabalar Fikrlari</h2>
+            <div class="row" id="fikrlar-list">
+                <!-- Fikrlar bu yerga yuklanadi -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-white py-4">
+        <div class="container text-center">
+            <p class="mb-1">&copy; Abdulaziz O'quv Markazi. Barcha huquqlar himoyalangan.</p>
+            <div class="social-icons mt-3">
+                <a href="#" class="text-white me-3"><i class="fab fa-telegram fa-2x"></i></a>
+                <a href="#" class="text-white me-3"><i class="fab fa-instagram fa-2x"></i></a>
+                <a href="#" class="text-white"><i class="fab fa-youtube fa-2x"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- O'z JavaScript faylimiz -->
+    <script src="script.js"></script>
+</body>
+</html>
